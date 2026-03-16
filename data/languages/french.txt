@@ -1980,674 +1980,674 @@ https://wiki.ddnet.org/wiki/Mapping
 
 [Translation credits: Add your own name here when you update translations]
 English translation by the DDNet Team
-== French translation by lordskelethom, Ubu, Choupom, clecle226, SunnyPistache, Pipou, Chairn, T tee, NRK, Nouaa, Sucre, archimede67, Sukya, Emilcha and Yubel
+== French translation by lordskelethom, Ubu, Choupom, clecle226, SunnyPistache, Pipou, Chairn, T tee, NRK, Nouaa, Sucre, archimede67, Sukya, Emilcha, Yubel and Nagi01 {LAN}
 
 [Graphics error]
 Out of VRAM. Try setting 'cl_skins_loaded_max' to a lower value or remove custom assets (skins, entities, etc.), especially those with high resolution.
-== 
+== Mémoire vidéo insuffisante. Essayez de réduire la valeur de 'cl_skins_loaded_max' ou supprimez des ressources personnalisées (skins, entités, etc.), notamment celles en haute résolution.
 
 Press Ctrl+Shift+G to disable debug graphs.
-== 
+== Appuyez sur Ctrl+Maj+G pour désactiver les graphiques de débogage.
 
 No demo with this filename exists
-== 
+== Aucune démo avec ce nom de fichier n'existe
 
 "%s" is not compatible with pnglite and cannot be loaded by old DDNet versions:
-== 
+== "%s" n'est pas compatible avec pnglite et ne peut pas être chargé par les anciennes versions de DDNet :
 
 Team save in progress. You'll be able to load with '/load %s'
-== 
+== Sauvegarde de l'équipe en cours. Vous pourrez charger avec '/load %s'
 
 Team save in progress. You'll be able to load with '/load %s' if save is successful or with '/load %s' if it fails
-== 
+== Sauvegarde de l'équipe en cours. Vous pourrez charger avec '/load %s' si la sauvegarde réussit ou avec '/load %s' si elle échoue
 
 Team successfully saved by %s. The database connection failed, using generated save code instead to avoid collisions. Use '/load %s' to continue
-== 
+== Équipe sauvegardée avec succès par %s. La connexion à la base de données a échoué, un code de sauvegarde généré est utilisé à la place pour éviter les conflits. Utilisez '/load %s' pour continuer
 
 Team successfully saved by %s. The database connection failed, using generated save code instead to avoid collisions. Use '/load %s' on %s to continue
-== 
+== Équipe sauvegardée avec succès par %s. La connexion à la base de données a échoué, un code de sauvegarde généré est utilisé à la place pour éviter les conflits. Utilisez '/load %s' sur %s pour continuer
 
 Save failed!
-== 
+== Sauvegarde échouée !
 
 Auto-sync player camera
-== 
+== Synchronisation automatique de la caméra du joueur
 
 [Auto camera]
 Disabled
-== 
+== Désactivée
 
 [Auto camera]
 Enabled
-== 
+== Activée
 
 [Auto camera]
 Unavailable for this player
-== 
+== Indisponible pour ce joueur
 
 [Auto camera]
 Inactive
-== 
+== Inactive
 
 [Auto camera]
 Active
-== 
+== Active
 
 Loading maps…
-== 
+== Chargement des cartes…
 
 [Spectating]
 Following %d: %s
-== 
+== Suivi de %d : %s
 
 [Spectating Camera Mode Icon]
 AUTO
-== 
+== AUTO
 
 [Important alert message]
 Press Esc or Tab to dismiss…
-== 
+== Appuyez sur Échap ou Tab pour ignorer…
 
 Server alert
-== 
+== Alerte du serveur
 
 Moderator alert
-== 
+== Alerte du modérateur
 
 Server could not be started. Make sure to grant the notification permission in the app settings so the server can run in the background.
-== 
+== Le serveur n'a pas pu démarrer. Assurez-vous d'autoriser les notifications dans les paramètres de l'application pour que le serveur puisse fonctionner en arrière-plan.
 
 Server could not be started
-== 
+== Le serveur n'a pas pu démarrer
 
 Loading map
-== 
+== Chargement de la carte
 
 Joining Tutorial server
-== 
+== Connexion au serveur de tutoriel
 
 There's an unsaved change in the touch controls editor, you might want to save it.
-== 
+== Il y a une modification non enregistrée dans l'éditeur des contrôles tactiles, vous voulez peut-être l'enregistrer.
 
 This name cannot be used for files and folders
-== 
+== Ce nom ne peut pas être utilisé pour les fichiers et dossiers
 
 You will be disconnected from the server.
-== 
+== Vous serez déconnecté du serveur.
 
 Could not get server list from master server
-== 
+== Impossible d'obtenir la liste des serveurs depuis le serveur maître
 
 There are no Tutorial servers available
-== 
+== Aucun serveur de tutoriel n'est disponible
 
 Retrying…
-== 
+== Nouvel essai…
 
 Error joining Tutorial server
-== 
+== Erreur lors de la connexion au serveur de tutoriel
 
 Could not find a Tutorial server. Check your internet connection.
-== 
+== Impossible de trouver un serveur de tutoriel. Vérifiez votre connexion internet.
 
 You're playing on a local server because no online Tutorial server could be found.\n\nYour record will only be saved locally.
-== 
+== Vous jouez sur un serveur local car aucun serveur de tutoriel en ligne n'a pu être trouvé.\n\nVotre record sera uniquement sauvegardé localement.
 
 Could not find online Tutorial server.\nStarting and connecting to local server…
-== 
+== Impossible de trouver un serveur de tutoriel en ligne.\nDémarrage et connexion au serveur local…
 
 Waiting for local server to stop…
-== 
+== En attente de l'arrêt du serveur local…
 
 Waiting for local server to start…
-== 
+== En attente du démarrage du serveur local…
 
 Error checking player name
-== 
+== Erreur lors de la vérification du pseudonyme
 
 Could not check for existing player with your name. Check your internet connection.
-== 
+== Impossible de vérifier l'existence d'un joueur avec votre pseudonyme. Vérifiez votre connexion internet.
 
 Start and connect to local server
-== 
+== Démarrer et se connecter au serveur local
 
 Error loading communities
-== 
+== Erreur lors du chargement des communautés
 
 Click to remove this community from your favorites.
-== 
+== Cliquez pour retirer cette communauté de vos favoris.
 
 Click to add this community to your favorites.
-== 
+== Cliquez pour ajouter cette communauté à vos favoris.
 
 Add clan
-== 
+== Ajouter un clan
 
 Add friend
-== 
+== Ajouter un ami
 
 [Demo playback]
 Live
-== 
+== En direct
 
 [Demo playback]
 Go to Live
-== 
+== Aller en direct
 
 Toggle auto camera
-== 
+== Activer/désactiver la caméra automatique
 
 Map size
-== 
+== Taille de la carte
 
 Are you sure that you want to disconnect and play this demo?
-== 
+== Êtes-vous sûr de vouloir vous déconnecter et lire cette démo ?
 
 Save all changes before turning off the editor?
-== 
+== Sauvegarder toutes les modifications avant de fermer l'éditeur ?
 
 https://wiki.ddnet.org/wiki/Touch_controls
-== 
+== https://wiki.ddnet.org/wiki/Touch_controls
 
 Community
-== 
+== Communauté
 
 [Team status]
 forbidden
-== 
+== Interdit
 
 [Team status]
 solo
-== 
+== Solo
 
 [Team status]
 allowed
-== 
+== Autorisé
 
 [Team status]
 required
-== 
+== Requis
 
 Teams
-== 
+== Équipes
 
 [Team size]
 minimum
-== 
+== minimum
 
 [Team size]
 maximum
-== 
+== maximum
 
 Layout
-== 
+== Disposition
 
 Visibility
-== 
+== Visibilité
 
 Behavior
-== 
+== Comportement
 
 Delete button
-== 
+== Supprimer le bouton
 
 Are you sure that you want to delete this button?
-== 
+== Êtes-vous sûr de vouloir supprimer ce bouton ?
 
 Duplicate
-== 
+== Dupliquer
 
 Please save your changes before duplicating a button.
-== 
+== Veuillez enregistrer vos modifications avant de dupliquer un bouton.
 
 Deselect
-== 
+== Désélectionner
 
 You'll lose unsaved changes after deselecting.
-== 
+== Vous perdrez les modifications non enregistrées après la désélection.
 
 Width
-== 
+== Largeur
 
 Height
-== 
+== Hauteur
 
 Shape
-== 
+== Forme
 
 [Touch button shape]
 Rectangle
-== 
+== Rectangle
 
 [Touch button shape]
 Circle
-== 
+== Cercle
 
 [Touch button label type]
 Plain
-== 
+== Texte brut
 
 [Touch button label type]
 Localized
-== 
+== Localisé
 
 [Touch button label type]
 Icon
-== 
+== Icône
 
 Behavior type
-== 
+== Type de comportement
 
 [Touch button behavior]
 Bind
-== 
+== Raccourci
 
 [Touch button behavior]
 Bind Toggle
-== 
+== Bascule de raccourci
 
 [Touch button behavior]
 Predefined
-== 
+== Prédéfini
 
 Info
-== 
+== Infos
 
 Command
-== 
+== Commande
 
 Label
-== 
+== Étiquette
 
 Label type
-== 
+== Type d'étiquette
 
 Add command
-== 
+== Ajouter une commande
 
 Delete command
-== 
+== Supprimer la commande
 
 [Touch button visibility preview]
 Included
-== 
+== Inclus
 
 [Touch button visibility preview]
 Excluded
-== 
+== Exclu
 
 [Touch button visibility preview]
 Ignore
-== 
+== Ignorer
 
 Button browser
-== 
+== Navigateur de boutons
 
 You can select buttons directly in the list below, or long press on a touch button on the screen to select it. You can also move and resize buttons by touch.
-== 
+== Vous pouvez sélectionner des boutons directement dans la liste ci-dessous, ou appuyer longuement sur un bouton tactile à l'écran pour le sélectionner. Vous pouvez également déplacer et redimensionner les boutons par toucher.
 
 New button
-== 
+== Nouveau bouton
 
 Select button by touch
-== 
+== Sélectionner un bouton par toucher
 
 No buttons match your filter criteria
-== 
+== Aucun bouton ne correspond à vos critères de filtre
 
 File
-== 
+== Fichier
 
 Buttons
-== 
+== Boutons
 
 Active color
-== 
+== Couleur active
 
 Inactive color
-== 
+== Couleur inactive
 
 Preview visibilities
-== 
+== Aperçu des visibilités
 
 Preview button visibility while the editor is active.
-== 
+== Aperçu de la visibilité des boutons pendant que l'éditeur est actif.
 
 Show all buttons
-== 
+== Afficher tous les boutons
 
 You can manage your touch controls settings on this page. Only changes that are saved will be available after restarting the client. You can share your touch controls with others by exporting them to the clipboard.\n\nYou can find more detailed information about the touch controls on the DDNet Wiki.
-== 
+== Vous pouvez gérer vos paramètres de contrôles tactiles sur cette page. Seules les modifications enregistrées seront disponibles après le redémarrage du client. Vous pouvez partager vos contrôles tactiles avec d'autres en les exportant dans le presse-papiers.\n\nVous trouverez des informations plus détaillées sur les contrôles tactiles sur le wiki DDNet.
 
 Open DDNet Wiki
-== 
+== Ouvrir le wiki DDNet
 
 Save all changes before switching selected button?
-== 
+== Sauvegarder toutes les modifications avant de changer de bouton sélectionné ?
 
 Discard
-== 
+== Ignorer
 
 No space for button
-== 
+== Pas d'espace pour le bouton
 
 There is not enough space available for the button. Check its visibilities and size.
-== 
+== Il n'y a pas assez d'espace disponible pour le bouton. Vérifiez ses visibilités et sa taille.
 
 Selected button not visible
-== 
+== Bouton sélectionné non visible
 
 The selected button is not visible. Do you want to deselect it or edit its visibility?
-== 
+== Le bouton sélectionné n'est pas visible. Voulez-vous le désélectionner ou modifier sa visibilité ?
 
 Edit
-== 
+== Modifier
 
 Width and height are required to be within the range from %d to %d.
-== 
+== La largeur et la hauteur doivent être comprises entre %d et %d.
 
 Button position is outside of the screen.
-== 
+== La position du bouton est en dehors de l'écran.
 
 The selected button is overlapping with other buttons.
-== 
+== Le bouton sélectionné chevauche d'autres boutons.
 
 Wrong button settings
-== 
+== Paramètres de bouton incorrects
 
 There is not enough space available to place another button.
-== 
+== Il n'y a pas assez d'espace disponible pour placer un autre bouton.
 
 [Touch button visibilities]
 Ingame
-== 
+== En jeu
 
 [Touch button visibilities]
 Zoom Allowed
-== 
+== Zoom autorisé
 
 [Touch button visibilities]
 Vote Active
-== 
+== Vote actif
 
 [Touch button visibilities]
 Dummy Allowed
-== 
+== Dummy autorisé
 
 [Touch button visibilities]
 Dummy Connected
-== 
+== Dummy connecté
 
 [Touch button visibilities]
 Rcon Authed
-== 
+== Rcon authentifié
 
 [Touch button visibilities]
 Demo Player
-== 
+== Lecteur de démo
 
 [Touch button visibilities]
 Extra Menu
-== 
+== Menu supplémentaire
 
 [Predefined touch button behaviors]
 Ingame Menu
-== 
+== Menu en jeu
 
 [Predefined touch button behaviors]
 Extra Menu
-== 
+== Menu supplémentaire
 
 [Predefined touch button behaviors]
 Emoticon
-== 
+== Émoticône
 
 [Predefined touch button behaviors]
 Spectate
-== 
+== Spectateur
 
 [Predefined touch button behaviors]
 Swap Action
-== 
+== Permuter l'action
 
 [Predefined touch button behaviors]
 Use Action
-== 
+== Utiliser l'action
 
 [Predefined touch button behaviors]
 Joystick Action
-== 
+== Action joystick
 
 [Predefined touch button behaviors]
 Joystick Aim
-== 
+== Visée joystick
 
 [Predefined touch button behaviors]
 Joystick Fire
-== 
+== Tir joystick
 
 [Predefined touch button behaviors]
 Joystick Hook
-== 
+== Grappin joystick
 
 Buttons with this behavior execute console commands like regular key binds.
-== 
+== Les boutons avec ce comportement exécutent des commandes console comme des raccourcis clavier habituels.
 
 Buttons with this behavior cycle between executing one of two or more specified commands.
-== 
+== Les boutons avec ce comportement alternent entre l'exécution de deux commandes ou plus parmi celles spécifiées.
 
 Buttons with this behavior execute some predefined actions.
-== 
+== Les boutons avec ce comportement exécutent des actions prédéfinies.
 
 Opens the ingame menu immediately when released.
-== 
+== Ouvre le menu en jeu immédiatement au relâchement.
 
 The extra menu button which toggles visibility of buttons with "Extra Menu" visibilities. Also opens the ingame menu on long press.
-== 
+== Le bouton de menu supplémentaire qui bascule la visibilité des boutons ayant les visibilités "Menu supplémentaire". Ouvre également le menu en jeu sur appui long.
 
 Opens the emoticon selector (this does not work with binds).
-== 
+== Ouvre le sélecteur d'émoticônes (cela ne fonctionne pas avec les raccourcis).
 
 Opens the spectator menu (this does not work with binds).
-== 
+== Ouvre le menu spectateur (cela ne fonctionne pas avec les raccourcis).
 
 Swaps the active action (fire and hook) for direct touch input and virtual joysticks.
-== 
+== Permute l'action active (tir et grappin) pour la saisie tactile directe et les joysticks virtuels.
 
 Uses the active action with the current aiming position.
-== 
+== Utilise l'action active avec la position de visée actuelle.
 
 Virtual joystick which uses the active action.
-== 
+== Joystick virtuel qui utilise l'action active.
 
 Virtual joystick which only aims without using an action.
-== 
+== Joystick virtuel qui vise uniquement sans utiliser d'action.
 
 Virtual joystick which always uses fire.
-== 
+== Joystick virtuel qui utilise toujours le tir.
 
 Virtual joystick which always uses hook.
-== 
+== Joystick virtuel qui utilise toujours le grappin.
 
 Player is ingame, i.e. not spectating.
-== 
+== Le joueur est en jeu, c'est-à-dire qu'il ne spectate pas.
 
 Zoom is allowed on this server.
-== 
+== Le zoom est autorisé sur ce serveur.
 
 A vote is currently active.
-== 
+== Un vote est actuellement en cours.
 
 Dummy is allowed on this server.
-== 
+== Le dummy est autorisé sur ce serveur.
 
 Dummy is currently connected.
-== 
+== Le dummy est actuellement connecté.
 
 Player is currently authed in rcon.
-== 
+== Le joueur est actuellement authentifié dans la rcon.
 
 Demo player is currently active.
-== 
+== Le lecteur de démo est actuellement actif.
 
 The extra menu with the given number is activated.
-== 
+== Le menu supplémentaire avec le numéro indiqué est activé.
 
 Update Rate
-== 
+== Fréquence de mise à jour
 
 Save power by lowering update rate (higher input latency)
-== 
+== Économisez de l'énergie en réduisant la fréquence de mise à jour (latence d'entrée plus élevée)
 
 Saves file
-== 
+== Fichier des sauvegardes
 
 Open the saves file
-== 
+== Ouvrir le fichier des sauvegardes
 
 This skin name cannot be used.
-== 
+== Ce nom de skin ne peut pas être utilisé.
 
 Skin could not be loaded due to an error. Check the local console for details.
-== 
+== Le skin n'a pas pu être chargé en raison d'une erreur. Consultez la console locale pour plus de détails.
 
 Skin could not be found.
-== 
+== Le skin est introuvable.
 
 No skins match your filter criteria
-== 
+== Aucun skin ne correspond à vos critères de filtre
 
 Show FPS
-== 
+== Afficher les FPS
 
 Renders your frame rate in the top right
-== 
+== Affiche votre fréquence d'images en haut à droite
 
 Show spectator cursor
-== 
+== Afficher le curseur du spectateur
 
 Show number of spectators
-== 
+== Afficher le nombre de spectateurs
 
 Censor profanity
-== 
+== Censurer les grossièretés
 
 Chat background color
-== 
+== Couleur de fond du chat
 
 [Show name plates]
 None
-== 
+== Aucun
 
 [Show name plates]
 Own
-== 
+== Le sien
 
 [Show name plates]
 Others
-== 
+== Les autres
 
 [Show name plates]
 All
-== 
+== Tous
 
 Name plates offset
-== 
+== Décalage des plaques de nom
 
 Show friend icon in name plates
-== 
+== Afficher l'icône ami dans les plaques de nom
 
 Show client IDs in name plates
-== 
+== Afficher les IDs des clients dans les plaques de nom
 
 Show client IDs on a separate line
-== 
+== Afficher les IDs des clients sur une ligne séparée
 
 Client IDs size
-== 
+== Taille des IDs des clients
 
 Hook Strength
-== 
+== Force du grappin
 
 Size of hook strength icon and number indicator
-== 
+== Taille de l'icône et de l'indicateur numérique de force du grappin
 
 Key Presses
-== 
+== Touches pressées
 
 Show players' key presses
-== 
+== Afficher les touches pressées des joueurs
 
 [Show players' key presses]
 None
-== 
+== Aucune
 
 [Show players' key presses]
 Own
-== 
+== Les siennes
 
 [Show players' key presses]
 Others
-== 
+== Celles des autres
 
 [Show players' key presses]
 All
-== 
+== Toutes
 
 Size of key press icons
-== 
+== Taille des icônes de touches pressées
 
 Preview player's name plate
-== 
+== Aperçu de la plaque de nom du joueur
 
 Preview dummy's name plate
-== 
+== Aperçu de la plaque de nom du dummy
 
 Colors of the hook collision line:
-== 
+== Couleurs de la ligne de collision du grappin :
 
 [Hook collision line color]
 When nothing is hookable
-== 
+== Quand rien n'est accrochable
 
 [Hook collision line color]
 When something is hookable
-== 
+== Quand quelque chose est accrochable
 
 [Hook collision line color]
 When a Tee is hookable
-== 
+== Quand un Tee est accrochable
 
 [Hook collision line color]
 Hook collision line tip
-== 
+== Pointe de la ligne de collision du grappin
 
 Dragger Outline Color
-== 
+== Couleur dragueur (contour)
 
 Dragger Inner Color
-== 
+== Couleur dragueur (intérieur)
 
 Show background quads
-== 
+== Afficher les quads d'arrière-plan
 
 AntiPing: prediction margin
-== 
+== AntiPing: marge de prédiction
 
 Scoreboard cursor
-== 
+== Curseur du tableau des scores
 
 Download
-== 
+== Télécharger
 
 Unmute
-== 
+== Réactiver le son
 
 Mute
-== 
+== Couper le son
 
 Unmute emoticons
-== 
+== Réactiver les émoticônes
 
 Mute emoticons
-== 
+== Désactiver les émoticônes
